@@ -6,7 +6,7 @@ Here, we will apply the Euler Method to keep track of both position and velocity
 
 ## Projectile Motion
 
-The coefficient of air resistance, $B_2$ = $C\phi Av^2$
+The coefficient of air resistance, $B_{2}v^2$ = $C\rho Av^2$. Where A is the cross-sectional area of the projectile, C is a constant equal to 0.5, and $\rho$ is the density of air, $1225kg/m^{3}$
 
 ## Plotting
 
